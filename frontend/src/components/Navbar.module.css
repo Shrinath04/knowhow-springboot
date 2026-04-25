@@ -1,0 +1,37 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  background: #1a1a2e;
+  color: #eee;
+  padding: 0 24px;
+  height: 56px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+.brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  flex: 1;
+  text-align: center;
+  color: #e2b96f;
+}
+.tagline {
+  font-size: 0.9rem;
+  color: #aaa;
+  width: 180px;
+  text-align: right;
+}
+.logoutBtn {
+  background: none;
+  border: none;
+  color: #e2b96f;
+  font-size: 1.2rem;
+  cursor: pointer;
+  width: 180px;
+  text-align: left;
+  transition: color 0.2s;
+}
+.logoutBtn:hover { color: #ff6b6b; }

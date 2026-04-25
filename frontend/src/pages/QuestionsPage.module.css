@@ -1,0 +1,132 @@
+.layout { display: flex; flex-direction: column; min-height: 100vh; background: #f0f2f5; }
+.body { display: flex; flex: 1; }
+
+/* Main content */
+.main { flex: 1; padding: 24px 32px; max-width: 900px; }
+.topBar { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.pageTitle { font-size: 1.5rem; font-weight: 700; color: #1a1a2e; }
+.actionMsg {
+  background: #d4edda; color: #155724; padding: 6px 14px;
+  border-radius: 20px; font-size: 0.85rem; font-weight: 600;
+  animation: fadeIn 0.3s ease;
+}
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; } }
+
+/* Search bar */
+.searchBar {
+  display: flex; align-items: center; gap: 10px;
+  background: #fff; border-radius: 12px;
+  padding: 10px 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+}
+.searchInput {
+  display: flex; align-items: center; gap: 10px;
+  flex: 1; border: 2px solid #e0e0e0; border-radius: 8px;
+  padding: 8px 14px; transition: border-color 0.2s;
+}
+.searchInput:focus-within { border-color: #e2b96f; }
+.searchInput i { color: #888; }
+.searchInput input { border: none; outline: none; width: 100%; font-size: 0.95rem; }
+.clearBtn { background: none; border: none; color: #aaa; cursor: pointer; font-size: 1rem; }
+.clearBtn:hover { color: #e74c3c; }
+
+.searchBtn, .addBtn {
+  background: #0f3460; color: #fff; border: none; border-radius: 8px;
+  padding: 10px 16px; font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; white-space: nowrap; transition: background 0.2s;
+}
+.searchBtn:hover { background: #16213e; }
+.addBtn { background: #e2b96f; color: #1a1a2e; }
+.addBtn:hover { background: #d4a555; }
+.micBtn {
+  background: #16213e; color: #e2b96f; border: none; border-radius: 8px;
+  padding: 10px 14px; font-size: 1rem; cursor: pointer; transition: background 0.2s;
+}
+.micBtn:hover { background: #0f3460; }
+
+/* Alerts */
+.alertError {
+  background: #ffeaea; color: #c0392b; border-radius: 8px;
+  padding: 10px 14px; font-size: 0.88rem; margin-bottom: 12px;
+}
+.loader, .empty {
+  text-align: center; color: #888; padding: 60px 20px;
+  font-size: 1.05rem;
+}
+
+/* Questions */
+.questionList { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.questionItem {
+  background: #fff; border-radius: 12px;
+  padding: 18px 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  transition: box-shadow 0.2s;
+}
+.questionItem:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+.questionRow { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.questionText { font-size: 0.98rem; color: #222; line-height: 1.5; flex: 1; }
+.qNum { font-weight: 700; color: #e2b96f; margin-right: 6px; }
+.answerToggleBtn {
+  background: #f0f2f5; color: #0f3460; border: 1px solid #d0d4dc;
+  border-radius: 8px; padding: 6px 12px; font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; white-space: nowrap; transition: all 0.2s; flex-shrink: 0;
+}
+.answerToggleBtn:hover { background: #0f3460; color: #fff; border-color: #0f3460; }
+
+/* Answers */
+.answerList { list-style: none; margin-top: 12px; padding-left: 16px; display: flex; flex-direction: column; gap: 6px; }
+.answerItem {
+  font-size: 0.9rem; color: #444; line-height: 1.5;
+  padding: 8px 12px; background: #f7f9fc; border-radius: 8px;
+  border-left: 3px solid #e2b96f;
+}
+.ansNum { font-weight: 700; color: #888; margin-right: 8px; }
+
+/* Answer input */
+.answerInputBox { margin-top: 14px; }
+.answerInputBox textarea {
+  width: 100%; border: 2px solid #e0e0e0; border-radius: 8px;
+  padding: 10px 14px; font-size: 0.9rem; resize: vertical;
+  outline: none; transition: border-color 0.2s; font-family: inherit;
+}
+.answerInputBox textarea:focus { border-color: #e2b96f; }
+.answerActions { display: flex; gap: 10px; margin-top: 8px; }
+.submitAnsBtn {
+  background: #e2b96f; color: #1a1a2e; border: none; border-radius: 8px;
+  padding: 8px 18px; font-weight: 700; cursor: pointer; transition: background 0.2s;
+}
+.submitAnsBtn:hover { background: #d4a555; }
+.cancelAnsBtn {
+  background: #f0f2f5; color: #666; border: 1px solid #d0d4dc;
+  border-radius: 8px; padding: 8px 16px; cursor: pointer; transition: background 0.2s;
+}
+.cancelAnsBtn:hover { background: #e0e4ea; }
+
+/* Modal */
+.modalOverlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.55);
+  display: flex; align-items: center; justify-content: center; z-index: 999;
+}
+.modal {
+  background: #fff; border-radius: 16px; padding: 36px 32px;
+  width: 100%; max-width: 480px; position: relative;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3); animation: fadeIn 0.2s ease;
+}
+.modalClose {
+  position: absolute; top: 14px; right: 18px; background: none; border: none;
+  font-size: 1.6rem; color: #aaa; cursor: pointer; line-height: 1;
+}
+.modalClose:hover { color: #e74c3c; }
+.modalTitle { font-size: 1.3rem; font-weight: 700; color: #1a1a2e; margin-bottom: 20px; }
+.modalForm { display: flex; flex-direction: column; gap: 14px; }
+.modalTextarea {
+  border: 2px solid #e0e0e0; border-radius: 10px; padding: 14px;
+  font-size: 0.95rem; resize: vertical; outline: none;
+  transition: border-color 0.2s; font-family: inherit;
+}
+.modalTextarea:focus { border-color: #e2b96f; }
+.modalSubmitBtn {
+  background: #0f3460; color: #fff; border: none; border-radius: 10px;
+  padding: 14px; font-size: 1rem; font-weight: 700; cursor: pointer;
+  transition: background 0.2s;
+}
+.modalSubmitBtn:hover { background: #16213e; }

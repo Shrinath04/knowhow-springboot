@@ -1,0 +1,24 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 12px;
+  background: #16213e;
+  min-height: calc(100vh - 56px);
+  width: 140px;
+  flex-shrink: 0;
+}
+.subjectBtn {
+  background: #0f3460;
+  color: #ddd;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  text-align: left;
+  font-weight: 500;
+}
+.subjectBtn:hover { background: #e2b96f; color: #1a1a2e; }
+.active { background: #e2b96f !important; color: #1a1a2e !important; font-weight: 700; }
